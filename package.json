@@ -35,7 +35,7 @@
     "preact-custom-element": "^4.2.0"
   },
   "devDependencies": {
-    "@leanup/cli": "^1.0.0-rc.516",
+    "@leanup/cli": "^1.3.50",
     "@leanup/cli-addons": "^1.0.0-rc.516",
     "@leanup/cli-preact": "^1.0.0-rc.516",
     "typescript": "^4.0.2"
